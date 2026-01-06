@@ -1,0 +1,235 @@
+{
+  "a": "Dang Thien X Zalo 0376016213 — Professional Optimization",
+  "b": {
+    "c": "Flux_Elite_Device_V1.2.0",
+    "d": "1.2.0",
+    "e": "system_architect",
+    "f": {
+      "g": true,
+      "h": true,
+      "i": true,
+      "j": true
+    },
+    "k": "Enhanced perceived sensitivity and pull strength on X/Y axes via input conditioning and frame pacing only, fully server-friendly, created by Dang Thien."
+  },
+  "l": {
+    "a": "Strict scope binding to official bundle identifiers only",
+    "m": [
+      "com.dts.freefireth",
+      "com.dts.freefiremax",
+      "com.apple.accessibility"
+    ],
+    "n": "exact_or_subprocess"
+  },
+  "o": {
+    "a": "ALLOWLIST — priority routing only, no blocking, no interception, no spoofing",
+    "p": "prefer_low_latency",
+    "q": [
+      "ffgarena.championship.garena.com",
+      "creditappeal.ind.freefiremobile.com",
+      "craffactory.us.freefiremobile.com",
+      "creditappeal.sea.freefiremobile.com",
+      "gamesecurity.us.freefiremobile.com",
+      "gamesecurity.sea.freefiremobile.com",
+      "ff.garena.co.id",
+      "ffsupport.garena.com",
+      "rankguide.freefireindiamobile.com",
+      "rankguide.us.freefiremobile.com",
+      "rankguide.sea.freefiremobile.com",
+      "ffguide.garena.com",
+      "garena.vn",
+      "hotro.ff.garena.vn",
+      "dl.dir.freefiremobile.com",
+      "gin.freefiremobile.com",
+      "akamaihd.net",
+      "akamaiedge.net",
+      "akamai.net",
+      "garenanow.com",
+      "freefiremobile.com",
+      "garena.com",
+      "ff.garena.com",
+      "ff.garena.vn",
+      "100067.connect.garena.com",
+      "100067.ff.connect.garena.com"
+    ],
+    "r": {
+      "a": "Allowed but rate-aware to avoid background spikes",
+      "s": [
+        "crashlytics.com",
+        "firebase-settings.crashlytics.com",
+        "appsflyer.com",
+        "appsflyersdk.com",
+        "cdn-settings.appsflyersdk.com"
+      ],
+      "t": "low"
+    }
+  },
+  "u": {
+    "a": "Condition-based silent activation to avoid unnecessary overhead",
+    "v": true,
+    "w": "silent",
+    "x": 500,
+    "y": {
+      "z": 4,
+      "aa": 25,
+      "ab": [
+        "warm",
+        "hot"
+      ]
+    },
+    "ac": true,
+    "ad": 30000
+  },
+  "ae": {
+    "a": "Transport-level tuning only — payload and protocol remain untouched",
+    "af": {
+      "ag": true,
+      "ah": "latency_weighted_affinity",
+      "ai": true,
+      "aj": 200
+    },
+    "ak": {
+      "ag": true,
+      "al": "dynamic_ttl",
+      "am": 300,
+      "an": 300
+    },
+    "ao": {
+      "ag": true,
+      "ap": 15000,
+      "aq": 5000,
+      "ar": 3,
+      "as": true
+    },
+    "at": {
+      "ag": true,
+      "au": 3,
+      "av": true
+    },
+    "aw": {
+      "ag": true,
+      "ax": 120,
+      "ay": true,
+      "az": 95
+    },
+    "ba": {
+      "ag": true,
+      "bb": "delay_sensitive_fairness",
+      "bc": "soft_backoff",
+      "bd": true
+    },
+    "be": {
+      "ag": true,
+      "bf": 120,
+      "bg": 1500,
+      "bh": 0.15,
+      "bi": true
+    }
+  },
+  "bj": {
+    "a": "Perception-level responsiveness tuning — no stat buffs, no aim assist, no logic changes",
+    "bk": {
+      "ag": true,
+      "bl": 1.1,
+      "bm": "prevent_spike"
+    },
+    "bn": {
+      "a": "Stabilizes touch sampling to feel more sensitive and decisive",
+      "ag": true,
+      "bo": {
+        "ag": true,
+        "bp": 120
+      },
+      "bq": {
+        "br": {
+          "bs": "adaptive",
+          "bt": 1.18,
+          "bu": true,
+          "bv": 0.12
+        },
+        "bw": {
+          "bs": "adaptive",
+          "bt": 1.15,
+          "bu": true,
+          "bv": 0.1
+        }
+      },
+      "bx": 9
+    },
+    "by": {
+      "a": "Perceived pull strength via motion curve shaping (non-invasive)",
+      "ag": true,
+      "bz": "progressive_acceleration",
+      "ca": {
+        "br": 0.22,
+        "bw": 0.18
+      },
+      "cb": {
+        "ag": true,
+        "cc": 0.85
+      },
+      "cd": 14
+    },
+    "ce": {
+      "ag": true,
+      "cf": "non_invasive",
+      "cg": 6
+    },
+    "ch": {
+      "ag": true,
+      "ci": {
+        "cj": 52,
+        "ab": "warm"
+      },
+      "ck": 0.05,
+      "cl": 800
+    },
+    "cm": {
+      "ag": true,
+      "cn": "frame_consistency",
+      "co": true,
+      "cp": true
+    }
+  },
+  "cq": {
+    "a": "Normalize behavior to stay within expected server patterns",
+    "cr": {
+      "ag": true,
+      "cs": "soft",
+      "ct": true
+    },
+    "cu": {
+      "ag": true,
+      "cv": 2,
+      "cw": "gradual"
+    },
+    "cx": {
+      "ag": true,
+      "cy": true,
+      "cz": "never"
+    },
+    "da": {
+      "ag": true,
+      "db": true,
+      "dc": true
+    }
+  },
+  "dd": {
+    "a": "Hard safety rails — profile disables itself on any violation",
+    "de": true,
+    "df": true,
+    "dg": true,
+    "dh": true,
+    "di": true,
+    "dj": true
+  },
+  "dk": {
+    "a": "Minimal, local-only diagnostics for tuning feedback",
+    "dl": true,
+    "dm": true,
+    "dn": true,
+    "do": true,
+    "dp": 24,
+    "dq": "low"
+  }
+}
